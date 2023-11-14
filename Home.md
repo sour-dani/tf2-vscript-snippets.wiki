@@ -1,3 +1,3 @@
 Welcome to the tf2-vscript-snippets wiki!
 
-- [TODO List](https://github.com/dangreene0/tf2-vscript-snippets/wiki/todo)
+- [TODO List](https://github.com/dangreene0/tf2-vscript-snippets/wiki/TODO)
