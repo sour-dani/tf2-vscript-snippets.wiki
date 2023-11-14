@@ -4,3 +4,4 @@
         - [NetProps](https://invalidvertex.com/tf2dump/netprops.txt)
         - [DataMaps](https://invalidvertex.com/tf2dump/datamaps.txt)
 - Organize files.
+- Add automation for [deploying extension to Marketplace.](https://code.visualstudio.com/api/working-with-extensions/continuous-integration)
