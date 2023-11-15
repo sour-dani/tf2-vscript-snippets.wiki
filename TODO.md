@@ -5,4 +5,3 @@
         - [DataMaps](https://invalidvertex.com/tf2dump/datamaps.txt)
         - [Entity Properties](https://sigwiki.potato.tf/index.php/Entity_Properties)
 - Organize files.
-- Add automation for [deploying extension to Marketplace.](https://code.visualstudio.com/api/working-with-extensions/continuous-integration)
