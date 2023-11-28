@@ -1,1 +1,1 @@
-- [Home](/home)
+- [Home](tf2-vscript-snippets/wiki/home)
