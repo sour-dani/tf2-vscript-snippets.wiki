@@ -7,3 +7,7 @@
 - Organize files.
 - Update dependency in automation
     - [New package info Action](https://github.com/marketplace/actions/get-package-info-fork)
+- Research Sublime Plugin SDK
+    - [ExtensionDocumentation](https://www.sublimetext.com/docs/porting_guide.html)
+- Research IntelliJ Platform SDK
+    - [Extension Documentation](https://plugins.jetbrains.com/docs/intellij/welcome.html)
