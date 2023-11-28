@@ -5,6 +5,5 @@
         - [DataMaps](https://invalidvertex.com/tf2dump/datamaps.txt)
         - [Entity Properties](https://sigwiki.potato.tf/index.php/Entity_Properties)
 - Organize files.
-- Migrate to Extension Publishing Action
-    - Allows for uploads to Marketplace and Open VSX
-        - [Docs](https://github.com/HaaLeo/publish-vscode-extension#readme)
+- Update dependency in automation
+    - [New package info Action](https://github.com/marketplace/actions/get-package-info-fork)
