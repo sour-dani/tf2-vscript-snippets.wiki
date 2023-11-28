@@ -4,7 +4,7 @@ Below are several ways to install the plugin into VSCode Compatible editors as w
 
 ## How to install from VSCode Marketplace
 1. [Visit Extension page.](https://marketplace.visualstudio.com/items?itemName=SourDani.tf2-vscript-snippets)
-2. Click Install
+2. Click Install.
 
 ## How to install from Open VSX
 1. [Visit Extension page.](https://open-vsx.org/extension/SourDani/tf2-vscript-snippets)
@@ -23,7 +23,7 @@ Below are several ways to install the plugin into VSCode Compatible editors as w
 ## How to manually install `.vsix' file
 1. [Visit Latest release.](https://github.com/dangreene0/tf2-vscript-snippets/releases/latest)
 2. Download `.vsix`. file.
-3. From Extensions click the triple dots and click `Install from VSIX`
+3. From Extensions click the triple dots and click `Install from VSIX`.
 
 ## How to manually install snippets into Sublime
 1. [Visit the source code repo.](https://github.com/dangreene0/tf2-vscript-snippets) and download `tf2-snippets.sublime-completions`.
